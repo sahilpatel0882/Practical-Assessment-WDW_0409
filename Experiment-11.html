@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Page</title>
+
+    <style>
+        /* General page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 20px;
+            padding: 10px;
+        }
+
+        /* Main container */
+        .container {
+            border: 1px solid #333;
+            width: 85%;
+            margin: auto;
+            padding: 15px;
+            min-height: 350px;
+        }
+
+        /* Website heading */
+        .header {
+            background-color: #292d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Product card */
+        .product {
+            width: 310px;
+            margin: auto;
+            padding: 10px;
+        }
+
+        /* Product image */
+        .product img {
+            width: 100%;
+            height: 155px;
+            object-fit: contain;
+            border: 1px solid #eeeeee;
+            background-color: #f8f8f8;
+        }
+
+        /* Product title */
+        .product h3 {
+            font-size: 15px;
+            margin-top: 8px;
+            margin-bottom: 5px;
+            color: #292929;
+        }
+
+        /* Product description */
+        .description {
+            font-size: 12px;
+            color: #666666;
+            margin-bottom: 10px;
+        }
+
+        /* Product price */
+        .price {
+            font-size: 14px;
+            font-weight: bold;
+            color: #16804a;
+        }
+
+        .old-price {
+            font-size: 12px;
+            color: #999999;
+            text-decoration: line-through;
+            margin-left: 8px;
+        }
+
+        /* Add to Cart button */
+        .cart-button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0875d1;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            margin-top: 10px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .cart-button:hover {
+            background-color: #005ba8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Website Header -->
+        <div class="header">
+            ShopEasy
+        </div>
+
+        <!-- Product Section -->
+        <div class="product">
+
+            <!-- Product Image -->
+            <img src="data:image/webp;base64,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" alt="Classic Cotton T-Shirt">
+
+            <!-- Product Details -->
+            <h3>Classic Cotton T-Shirt</h3>
+
+            <p class="description">
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.
+            </p>
+
+            <!-- Product Price -->
+            <div>
+                <span class="price">₹799</span>
+                <span class="old-price">₹1,499</span>
+            </div>
+
+            <!-- Add to Cart -->
+            <button class="cart-button" type="button">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
